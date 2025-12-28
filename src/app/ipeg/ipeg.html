@@ -1,0 +1,9 @@
+<div class="col-md-4" *ngFor="let item of person; let i = index">
+  <div class="service-card">
+    <img [src]="item.image" alt="{{ item.name }}" width="200" height="200">
+    <div class="card-content">
+      <h5>{{ item.name }}</h5>
+      <p>{{ item.email }}</p>
+    </div>
+  </div>
+</div>

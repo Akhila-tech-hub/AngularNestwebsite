@@ -1,0 +1,62 @@
+
+/* SERVICES SECTION */
+.services-section {
+    padding: 60px 0;
+}
+
+.services-section h2 {
+    font-weight: 700;
+}
+
+.services-section h2 span {
+    color: #0d6efd;
+}
+
+.services-section p {
+    color: #6c757d;
+}
+
+/* SERVICE CARD */
+.service-card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.35s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.service-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.service-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 30px 50px rgba(0,0,0,0.2);
+}
+
+.card-content {
+    padding: 25px;
+    text-align: center;
+}
+
+.card-content h5 {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    font-size: 0.95rem;
+    color: #6c757d;
+}
+
+.card-content a {
+    text-decoration: none;
+    font-weight: 500;
+    color: #0d6efd;
+}
+
+.card-content a:hover {
+    text-decoration: underline;
+}

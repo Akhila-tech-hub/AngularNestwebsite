@@ -1,0 +1,84 @@
+
+/* ================= HERO / HEADER ================= */
+.industry-header {
+  background: linear-gradient(
+      rgba(45, 30, 20, 0.75),
+      rgba(45, 30, 20, 0.75)
+    ),
+    url("https://images.pexels.com/photos/264547/pexels-photo-264547.jpeg");
+  background-size: cover;
+  background-position: center;
+  padding: 120px 0;
+  color: #ffffff;
+}
+
+.industry-header h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.industry-header .lead {
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.industry-header p {
+  font-size: 1rem;
+  opacity: 0.95;
+}
+
+.industry-header .btn {
+  border-radius: 30px;
+  padding: 12px 32px;
+  font-weight: 600;
+}
+
+/* ================= SERVICES ================= */
+.services-section {
+  background: #ffffff;
+}
+
+.services-section h2 {
+  font-size: 2.4rem;
+  font-weight: 700;
+}
+
+.services-section .text-muted {
+  font-size: 1rem;
+}
+
+/* ================= CARDS ================= */
+.health-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  height: 100%;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.health-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 20px;
+}
+
+.health-card h5 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.health-card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.health-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.15);
+}

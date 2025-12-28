@@ -1,0 +1,53 @@
+
+/* ================= HERO SECTION ================= */
+.industry-header {
+  background:
+    linear-gradient(rgba(113, 0, 57, 0.75), rgba(0, 78, 15, 0.75)),
+    url("https://nestdigital.com/wp-content/uploads/2023/06/Rectangle-168.jpg")
+    center/cover no-repeat;
+
+  padding: 6rem 0;
+  color: #ffffff;
+}
+
+.industry-header h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.industry-header p {
+  color: #e5e7eb;
+  font-size: 1.05rem;
+  max-width: 600px;
+}
+
+/* ================= SERVICES ================= */
+.services-section h2 {
+  font-weight: 700;
+}
+
+.health-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  height: 100%;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.health-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.health-card h5 {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.health-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+}
